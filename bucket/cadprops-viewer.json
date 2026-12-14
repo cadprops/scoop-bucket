@@ -1,0 +1,27 @@
+{
+    "version": "1.2.2",
+    "description": "Offline Windows CAD viewer for SLDPRT, CATPart, NX, Creo, Inventor, Solid Edge, STEP, IGES, STL, DXF and G-code files with B-Rep measurement.",
+    "homepage": "https://www.cadprops.com/desktop/",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://www.cadprops.com/terms/"
+    },
+    "notes": [
+        "Free tier: STEP, IGES, STL, DXF and G-code viewing.",
+        "Pro (native SolidWorks/CATIA/NX/Creo/Inventor/Solid Edge reading, measurement, comparison, export): https://www.cadprops.com/desktop/",
+        "Requires Windows 10/11 x64 and the Microsoft Edge WebView2 runtime."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://downloads.cadprops.com/CADProps-Viewer-1.2.2-x64-Setup.exe",
+            "hash": "bd2775ff7fb91c3c0320cf999af171b61e7e132473cdf115115e1277cab9c918",
+            "innosetup": true
+        }
+    },
+    "shortcuts": [
+        [
+            "cadprops-desktop.exe",
+            "CADProps Viewer"
+        ]
+    ]
+}
